@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 252" role="img" aria-labelledby="title details">
+<title id="title">First node death</title>
+<desc id="details">LEACH-RLC 940 rounds, DQN 1,675 rounds, Decision Transformer 2,277 rounds</desc>
+<rect width="670" height="252" rx="12" fill="#f6f8f8"/>
+<g font-family="system-ui, sans-serif" fill="#172c39">
+<text x="30" y="44" font-size="25" font-weight="700">First node death</text>
+<text x="30" y="70" font-size="15">Rounds · 1,000 nodes · 100 × 100 m · 0.5 J</text>
+<text x="30" y="115" font-size="17">LEACH-RLC</text>
+<rect x="235" y="99" width="136.23" height="20" fill="#92a5af"/>
+<text x="635" y="115" text-anchor="end" font-size="17">940</text>
+<text x="30" y="162" font-size="17">DQN</text>
+<rect x="235" y="146" width="242.75" height="20" fill="#536f83"/>
+<text x="635" y="162" text-anchor="end" font-size="17">1,675</text>
+<text x="30" y="209" font-size="17">Decision Transformer</text>
+<rect x="235" y="193" width="330.00" height="20" fill="#16675e"/>
+<text x="635" y="209" text-anchor="end" font-size="17">2,277</text>
+</g>
+</svg>
